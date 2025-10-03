@@ -4,3 +4,5 @@ A framework that seamlessly combines a Command Bus/Event Bus/Response Bus Commun
 Who Would Use StatePipes?
 The target audience for StatePipes is SCADA, IoT, and Robotics software development. In general terms StatePipes is ideally suited for systems that need to orchestrate multiple distributed devices into a aggregate device.
 
+See youtube channel, http://www.youtube.com/@StatePipes, for training videos.
+
