@@ -1,5 +1,5 @@
 What is StatePipes?
-A framework that seamlessly Combines a Command Bus/Event Bus/Response Bus Communication Patterns with Stateless StateMachines in order to provide a state oriented programming paradigm for stateful services.
+A framework that seamlessly combines a Command Bus/Event Bus/Response Bus Communication Patterns with Stateless StateMachines in order to provide a state oriented programming paradigm for stateful services.
 
 Who Would Use StatePipes?
 The target audience for StatePipes is SCADA, IoT, and Robotics software development. In general terms StatePipes is ideally suited for systems that need to orchestrate multiple distributed devices into a aggregate device.
