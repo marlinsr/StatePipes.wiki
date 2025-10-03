@@ -1,1 +1,0 @@
-Descriptions of classes and methods useful for developing StatePipes services and/or interfacing with them.
