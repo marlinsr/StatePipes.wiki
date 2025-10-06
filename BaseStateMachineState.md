@@ -1,5 +1,5 @@
 
-================================_**Fire helper method documentation**_=====
+=====_**Fire helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of a
 protected Fire helper method within a state class inheriting
@@ -51,7 +51,7 @@ protected void Fire(TTrigger trigger)
   that causes an immediate re-entry into the same state, potentially
   creating an infinite loop.
 
-================================_**FireExternal helper method documentation**_=====
+=====_**FireExternal helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of a
 protected FireExternal helper method within a state class inheriting
@@ -120,7 +120,7 @@ targetStateMachine, TTrigger trigger)
   (targetStateMachine) should be robustly managed. A null reference
   could lead to a NullReferenceException.
 
-================================_**SendCurrentStatus helper method documentation**_=====
+=====_**SendCurrentStatus helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected SendCurrentStatus helper method within a state class that
@@ -176,7 +176,7 @@ protected void SendCurrentStatus()
   is broadcast to subscribers. This will typically include the current
   state and other relevant details \[\]. 
 
-================================_**SendCurrentStatusAllStateMachines() helper method documentation**_=====
+=====_**SendCurrentStatusAllStateMachines() helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected SendCurrentStatusAllStateMachines() helper method within a
@@ -234,7 +234,7 @@ protected void SendCurrentStatusAllStateMachines()
   of each individual state machine. External subscribers must be aware
   of this structure to correctly interpret the event.
 
-================================_**GetCurrentStateForExternal\<TStateMachine\>() helper method documentation**_=====
+=====_**GetCurrentStateForExternal\<TStateMachine\>() helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected GetCurrentStateForExternal\<TStateMachine\>() helper
@@ -294,7 +294,7 @@ TStateMachine : class, IStateMachine
 - **Process Scope:** This method only works for state machines that are
   active within the same application process.
 
-================================_**SendCommand\<TTriggerCommand\>(TTriggerCommand command) helper method documentation**_=====
+=====_**SendCommand\<TTriggerCommand\>(TTriggerCommand command) helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected SendCommand\<TTriggerCommand\>() helper method within a
@@ -358,7 +358,7 @@ where TTriggerCommand : BaseTriggerCommand
   receiver state machine. It only needs to know the command type. Prefer
   this method over Fire.
 
-================================_**PublishEvent\<TEvent\>(TEvent ev) helper method documentation**_=====
+=====_**PublishEvent\<TEvent\>(TEvent ev) helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected PublishEvent\<TEvent\>() helper method within a state
@@ -421,7 +421,7 @@ IEvent
   handle receiving the same event multiple times without causing side
   effects.
 
-================================_**SendResponse\<TEvent\>(TEvent ev, BusConfig responseInfo) helper method documentation**_=====
+=====_**SendResponse\<TEvent\>(TEvent ev, BusConfig responseInfo) helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected SendResponse\<TEvent\>() helper method within a state
@@ -486,7 +486,7 @@ responseInfo) where TEvent : class,* *IEvent**
   passed to the SendResponse() method. Without it,
   the **ResponseBus** will not know where to route the response.
 
-================================_**CreateDelayedMessageSender\<TMessage\>() helper method documentation**_=====
+=====_**CreateDelayedMessageSender\<TMessage\>() helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected CreateDelayedMessageSender\<TMessage\>() helper method
@@ -555,7 +555,7 @@ CreateDelayedMessageSender\<TMessage\>() where TMessage : class
   instance and its process. They will not persist across application
   restarts.
 
-================================_**GetCurrentTrigger\<TTriggerCommand\>() helper method documentation**_=====
+=====_**GetCurrentTrigger\<TTriggerCommand\>() helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected GetCurrentTrigger\<TTriggerCommand\>() helper method
@@ -614,7 +614,7 @@ TTriggerCommand : BaseTriggerCommand
   to the method matches the type of the trigger that is expected to have
   caused the transition or is being evaluated.
 
-================================_**GetCurrentResponseInfo() helper method documentation**_=====
+=====_**GetCurrentResponseInfo() helper method documentation**_=====
 
 This documentation describes the expected implementation and usage of
 the protected GetCurrentResponseInfo() helper method within a state
