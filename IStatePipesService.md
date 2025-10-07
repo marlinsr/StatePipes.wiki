@@ -110,12 +110,11 @@ Remarks
 
   - **Triggers**: The majority of commands sent to the service will be
     triggers for the state machine. These command objects should derive
-    from the BaseTriggerCommand \[2.1\].
+    from the BaseTriggerCommand.
   - **Other Commands**: A few specialized commands are not triggers and
     do not derive from BaseTriggerCommand. These are typically used for
     internal service communication or system-level actions and can be
-    found in the StatePipes/Messages directory of the repository
-    \[2.2\].
+    found in the StatePipes/Messages directory of the repository.
 
 - **Asynchronous Execution**: Although this method is synchronous, the
   command is immediately enqueued onto a single-threaded bus for later
