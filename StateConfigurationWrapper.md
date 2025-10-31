@@ -133,3 +133,15 @@ SubstateOf(TState superstate)
   a superstate. The substate will inherit all the transitions and
   behaviors configured for the superstate.
 - **Returns**: The current StateConfigurationWrapper instance. 
+
+_**RegisterEvent**_
+
+StateConfigurationWrapper\<TState, TTrigger, TContext\>
+RegisterEvent(TEvent ev)
+
+- **Purpose**: Documents the events that are published by the state.
+- **Description**: Displays the events that are published by each state
+  on the state machine diagram, so that in conjunction with auto-
+  generated proxies you can trace operations through connected state
+  machines from disparate code bases.
+- **Returns**: The current StateConfigurationWrapper instance. 
