@@ -17,8 +17,7 @@ Stateless GitHub repository. 
 
 _**MoveToState**_
 
-StateConfigurationWrapper
-MoveToState\<TState\>()
+StateConfigurationWrapper MoveToState\<TState\>()
 
 - **Purpose**: Configures an automatic transition to a substate upon
   entry.
@@ -40,10 +39,8 @@ provide a consistent and context-aware fluent configuration experience. 
 
 _**OnEntry**_
 
-StateConfigurationWrapper
-OnEntry(Func\<TContext, Task\> entryAction)\
-StateConfigurationWrapper
-OnEntry(Func\<TContext, Task\> entryAction, string description)
+StateConfigurationWrapper OnEntry(Func\<TContext, Task\> entryAction)\
+StateConfigurationWrapper OnEntry(Func\<TContext, Task\> entryAction, string description)
 
 - **Purpose**: Configures an action to run when the state is entered.
 - **Description**: Registers an asynchronous action to be performed
@@ -55,10 +52,8 @@ OnEntry(Func\<TContext, Task\> entryAction, string description)
 
 _**OnExit**_
 
-StateConfigurationWrapper
-OnExit(Func\<TContext, Task\> exitAction)\
-StateConfigurationWrapper
-OnExit(Func\<TContext, Task\> exitAction, string description)
+StateConfigurationWrapper OnExit(Func\<TContext, Task\> exitAction)\
+StateConfigurationWrapper OnExit(Func\<TContext, Task\> exitAction, string description)
 
 - **Purpose**: Configures an action to run when the state is exited.
 - **Description**: Registers an asynchronous action to be performed
@@ -68,7 +63,7 @@ OnExit(Func\<TContext, Task\> exitAction, string description)
 
 _**Permit**_
 
-StateConfigurationWrapper Permit\<TTrigger, TState\>
+StateConfigurationWrapper Permit\<TTrigger, TState\>()
 
 - **Purpose**: Configures a transition to a new state.
 - **Description**: Permits the state machine to transition from the
@@ -79,8 +74,7 @@ StateConfigurationWrapper Permit\<TTrigger, TState\>
 
 _**PermitReentry**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
-PermitReentry(TTrigger trigger)
+StateConfigurationWrapper PermitReentry\<TTrigger\>()
 
 - **Purpose**: Configures a transition back to the current state.
 - **Description**: Allows the state machine to re-enter its current
@@ -90,8 +84,7 @@ PermitReentry(TTrigger trigger)
 
 _**PermitIf**_
 
-StateConfigurationWrapper
-PermitIf\<TTrigger, TState\>(Func\<TContext, bool\> guard)
+StateConfigurationWrapper PermitIf\<TTrigger, TState\>(Func\<TContext, bool\> guard)
 
 - **Purpose**: Configures a conditional transition to a new state.
 - **Description**: Permits a transition to the destinationState only if
@@ -111,8 +104,7 @@ StateConfigurationWrapper Ignore\<TTrigger\>()
 
 _**IgnoreIf**_
 
-StateConfigurationWrapper
-IgnoreIf\<TTrigger trigger\>(Func\<TContext, bool\> guard)
+StateConfigurationWrapper IgnoreIf\<TTrigger trigger\>(Func\<TContext, bool\> guard)
 
 - **Purpose**: Configures a conditional trigger to be ignored.
 - **Description**: Causes the specified trigger to be ignored if the
@@ -122,8 +114,7 @@ IgnoreIf\<TTrigger trigger\>(Func\<TContext, bool\> guard)
 
 _**SubstateOf**_
 
-StateConfigurationWrapper
-SubstateOf\<TState\>()
+StateConfigurationWrapper SubstateOf\<TState\>()
 
 - **Purpose**: Establishes a hierarchical state relationship.
 - **Description**: Configures the current state as a substate of
@@ -133,8 +124,7 @@ SubstateOf\<TState\>()
 
 _**RegisterEvent**_
 
-StateConfigurationWrapper
-RegisterEvent\<TEvent\>()
+StateConfigurationWrapper RegisterEvent\<TEvent\>()
 
 - **Purpose**: Documents the events that are published by the state.
 - **Description**: Displays the events that are published by each state
