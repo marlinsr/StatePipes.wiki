@@ -137,7 +137,7 @@ SubstateOf(TState superstate)
 _**RegisterEvent**_
 
 StateConfigurationWrapper\<TState, TTrigger, TContext\>
-RegisterEvent<TEvent>()
+RegisterEvent\<TEvent\>()
 
 - **Purpose**: Documents the events that are published by the state.
 - **Description**: Displays the events that are published by each state
