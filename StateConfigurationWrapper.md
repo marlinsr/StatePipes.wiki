@@ -17,8 +17,8 @@ Stateless GitHub repository. 
 
 _**MoveToState**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
-MoveToState(TState substate)
+StateConfigurationWrapper
+MoveToState\<TState\>()
 
 - **Purpose**: Configures an automatic transition to a substate upon
   entry.
@@ -40,9 +40,9 @@ provide a consistent and context-aware fluent configuration experience. 
 
 _**OnEntry**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
+StateConfigurationWrapper
 OnEntry(Func\<TContext, Task\> entryAction)\
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
+StateConfigurationWrapper
 OnEntry(Func\<TContext, Task\> entryAction, string description)
 
 - **Purpose**: Configures an action to run when the state is entered.
@@ -55,9 +55,9 @@ OnEntry(Func\<TContext, Task\> entryAction, string description)
 
 _**OnExit**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
+StateConfigurationWrapper
 OnExit(Func\<TContext, Task\> exitAction)\
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
+StateConfigurationWrapper
 OnExit(Func\<TContext, Task\> exitAction, string description)
 
 - **Purpose**: Configures an action to run when the state is exited.
@@ -68,8 +68,7 @@ OnExit(Func\<TContext, Task\> exitAction, string description)
 
 _**Permit**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\> Permit(TTrigger
-trigger, TState destinationState)
+StateConfigurationWrapper Permit\<TTrigger, TState\>
 
 - **Purpose**: Configures a transition to a new state.
 - **Description**: Permits the state machine to transition from the
@@ -91,9 +90,8 @@ PermitReentry(TTrigger trigger)
 
 _**PermitIf**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
-PermitIf(TTrigger trigger, TState destinationState, Func\<TContext,
-bool\> guard)
+StateConfigurationWrapper
+PermitIf\<TTrigger, TState\>(Func\<TContext, bool\> guard)
 
 - **Purpose**: Configures a conditional transition to a new state.
 - **Description**: Permits a transition to the destinationState only if
@@ -103,8 +101,7 @@ bool\> guard)
 
 _**Ignore**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\> Ignore(TTrigger
-trigger)
+StateConfigurationWrapper Ignore\<TTrigger\>()
 
 - **Purpose**: Prevents a trigger from causing a state transition.
 - **Description**: Configures the state machine to ignore the
@@ -114,8 +111,8 @@ trigger)
 
 _**IgnoreIf**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
-IgnoreIf(TTrigger trigger, Func\<TContext, bool\> guard)
+StateConfigurationWrapper
+IgnoreIf\<TTrigger trigger\>(Func\<TContext, bool\> guard)
 
 - **Purpose**: Configures a conditional trigger to be ignored.
 - **Description**: Causes the specified trigger to be ignored if the
@@ -125,8 +122,8 @@ IgnoreIf(TTrigger trigger, Func\<TContext, bool\> guard)
 
 _**SubstateOf**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
-SubstateOf(TState superstate)
+StateConfigurationWrapper
+SubstateOf\<TState\>()
 
 - **Purpose**: Establishes a hierarchical state relationship.
 - **Description**: Configures the current state as a substate of
@@ -136,7 +133,7 @@ SubstateOf(TState superstate)
 
 _**RegisterEvent**_
 
-StateConfigurationWrapper\<TState, TTrigger, TContext\>
+StateConfigurationWrapper
 RegisterEvent\<TEvent\>()
 
 - **Purpose**: Documents the events that are published by the state.
